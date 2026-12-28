@@ -15,9 +15,7 @@ I am a plant ecologist and remote sensing scientist, currently working as a Rese
 
 ### Open-source Projects
 
-- **R packages and code:** [CWT](https://github.com/Antguz/CWT), [rTLS](https://github.com/Antguz/rTLS), [SpecTraits](https://github.com/ASCEND-BII/SpecTraits),
-[PLSR leaf traits](https://github.com/Antguz/PLSR_leaf-traits)
-
----
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Antguz&langs_count=3&hide=javascript,go,html,css,tex)
+- **R packages:** [CWT](https://github.com/Antguz/CWT) | [rTLS](https://github.com/Antguz/rTLS)
+- **Web applications:** [HerbSHARE](https://herbshare.org) | [SpecTraits](https://antguz-spectraits.share.connect.posit.cloud/)
+- **Mapping pipelines:** [Mapping oak wilt disease](https://github.com/ASCEND-BII/Oak-wilt_disease) | [Mapping forest community composition](https://github.com/Antguz/mapping-communities) 
+- **Code from manuscripts:** [PLSR traits](https://github.com/Antguz/PLSR_leaf-traits) | [UAV-LiDAR](https://github.com/Cavender-Bares-Lab/UAV-LiDAR-Processing)
